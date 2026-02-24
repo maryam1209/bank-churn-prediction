@@ -1,4 +1,5 @@
 🏦 Bank Customer Churn Prediction App
+
 📋 Project Overview
 This application predicts whether a bank customer will churn (leave the bank) using a machine learning model. It consists of a FastAPI backend serving predictions and a Streamlit frontend for user interaction.
 
